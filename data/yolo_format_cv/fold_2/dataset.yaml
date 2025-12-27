@@ -1,0 +1,31 @@
+# YOLOv8 Dataset - Fold 2/3
+path: /home/kaan/Projects/ML-YL/ship-detection-yolo-vs-transformer/data/yolo_format_cv/fold_2
+train: train/images
+val: val/images
+nc: 25
+names:
+  0: Other Ship
+  1: Other Warship
+  2: Submarine
+  3: Aircraft Carrier
+  4: Cruiser
+  5: Destroyer
+  6: Frigate
+  7: Patrol
+  8: Landing
+  9: Commander
+  10: Auxiliary Ships
+  11: Other Merchant
+  12: Container Ship
+  13: RoRo
+  14: Cargo
+  15: Barge
+  16: Tugboat
+  17: Ferry
+  18: Yacht
+  19: Sailboat
+  20: Fishing Vessel
+  21: Oil Tanker
+  22: Hovercraft
+  23: Motorboat
+  24: Dock

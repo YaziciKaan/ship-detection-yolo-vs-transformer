@@ -1,0 +1,20 @@
+# YOLOv8 Dataset Configuration - ShipRSImageNet V1 Level 1
+# Auto-generated from COCO format
+
+# Dataset root
+path: /home/kaan/Projects/ML-YL/ship-detection-yolo-vs-transformer/data/yolo_format
+
+# Split paths (relative to path)
+train: train/images
+val: val/images
+# test: test/images  # No annotations for test
+
+# Number of classes
+nc: 4
+
+# Class names (YOLO uses 0-indexed, COCO uses 1-indexed)
+names:
+  0: Other Ship
+  1: Warship
+  2: Merchant
+  3: Dock

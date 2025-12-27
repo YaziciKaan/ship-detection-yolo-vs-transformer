@@ -1,0 +1,1 @@
+/home/kaan/Projects/ML-YL/ship-detection-yolo-vs-transformer/data/yolo_format/val/labels/1452__1840_2218.txt

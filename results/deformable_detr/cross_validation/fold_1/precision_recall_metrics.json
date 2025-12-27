@@ -1,0 +1,11 @@
+{
+  "fold": 1,
+  "precision": 0.8410502538562817,
+  "recall": 0.5582833582162138,
+  "f1_score": 0.6710966142058928,
+  "true_positives": 2979,
+  "false_positives": 563,
+  "false_negatives": 2357,
+  "conf_threshold": 0.3,
+  "iou_threshold": 0.5
+}
